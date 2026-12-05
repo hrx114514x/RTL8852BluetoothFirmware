@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "target_usb": "0BDA:4852",
+  "transport_source": {
+    "url": "https://github.com/bennetzakaria/RTLBluetoothFirmware",
+    "commit": "b83e314500be5b88b48cd3516b9c0d46e3e64e2d",
+    "license": "GPL-2.0-or-later"
+  },
+  "parser_source": {
+    "url": "https://github.com/thegwchr/RealtekBluetoothFirmware",
+    "commit": "22e501a8a0a7aba8bb4e594bc6f40b1a67391af9",
+    "path": "RealtekBluetoothFirmware/RtlFwParse.h",
+    "license": "GPL-2.0-or-later"
+  },
+  "firmware": {
+    "url": "https://kernel.googlesource.com/pub/scm/linux/kernel/git/firmware/linux-firmware/+/f567178d07c4873df35be4c7ae6bf2f3d289e860/rtl_bt/rtl8852au_fw.bin",
+    "commit": "f567178d07c4873df35be4c7ae6bf2f3d289e860",
+    "license": "licenses/LICENCE.rtlwifi_firmware.txt",
+    "sha256": "fb52f72e986d4c96dbf7263650d3766abcbcf10c0a4f23a065ba2c388b19c125",
+    "bytes": 63352,
+    "test_payload_sha256": "2a85d674250d4d1f51321c1e3fbccd4b556e494095b5c7cc515df3ddad502801"
+  }
+}

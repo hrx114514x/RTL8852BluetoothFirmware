@@ -1,0 +1,7 @@
+/.DS_Store
+/*.o
+/RTL8852BluetoothFirmware.kext/
+/RTLFirmwareData.hpp
+/tests/payload.bin
+/tests/target_test
+/tests/target_test.dSYM/
