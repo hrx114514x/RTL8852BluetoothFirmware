@@ -6,9 +6,9 @@ Firmware loader for the Realtek RTL8852AE Bluetooth USB controller (VID:PID `0BD
 
 ## 实测范围
 
-- `0.2.0` 在 Lenovo Air14、macOS Sequoia 15.8.1（24H32）上通过启动加载、固件上传和版本读回。实机保留了独立的 BlueToolFixup。
-- 配对、音频、睡眠唤醒和其他机型尚未验收。iPhone 热点的 BLE 激活仍需要单独的兼容处理，本仓库提供固件加载部分。
-- 构建目标为 x86_64，最低链接版本为 macOS 15.5。实机验证范围见上。
+- `0.2.0` 已在 Lenovo Air14、macOS Sequoia 15.8.1（24H32）的 OpenCore 配置上通过实机验收，蓝牙可正常日常使用。实测配置配合 BlueToolFixup。
+- iPhone 热点的 BLE 激活依赖单独的兼容处理。
+- 构建目标为 x86_64，最低链接版本为 macOS 15.5。其他机型和系统版本尚未验证。
 
 ## 下载和安装
 
