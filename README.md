@@ -10,6 +10,10 @@ Firmware loader for the Realtek RTL8852AE Bluetooth USB controller (VID:PID `0BD
 - iPhone 热点的 BLE 激活依赖单独的兼容处理。
 - 构建目标为 x86_64，最低链接版本为 macOS 15.5。其他机型和系统版本尚未验证。
 
+## 睡眠唤醒恢复
+
+如果睡醒后耳机仍显示已连接却没有声音，可以安装[唤醒恢复服务](wake-recovery/)。它在 Realtek USB 控制器重新枚举且旧的 `bluetoothd` 未能接管时，触发一次自动恢复。已在上述 Air14 配置上实测，唤醒后耳机自动恢复出声。
+
 ## 下载和安装
 
 从 [GitHub Releases](https://github.com/hrx114514x/RTL8852BluetoothFirmware/releases) 下载 `RTL8852BluetoothFirmware-0.2.0.zip`，也可以从源码构建。
